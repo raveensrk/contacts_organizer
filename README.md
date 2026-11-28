@@ -210,3 +210,7 @@ and contact names. No real address-book data goes into the repository.
   `Cocoa error 134092` while the store faults the field it may not read. Those
   writes go to Contacts.app through `osascript` instead, and the output marks
   them `via Contacts.app`.
+
+The full design, every rule the tool keeps, is in
+[contacts_organizer.md](contacts_organizer.md). Code notes for agents are in
+[AGENTS.md](AGENTS.md).
