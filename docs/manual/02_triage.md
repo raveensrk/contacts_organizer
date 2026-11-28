@@ -42,11 +42,13 @@ CONTACTS_ORGANIZER_SIMPLE=1 contacts-organizer
 ## Common tasks
 
 - **Make a new list while filing:** type its name; when nothing matches,
-  `enter` offers to create it.
+  `enter` offers to create it. The names Wishlist and No Wishlist are kept for
+  the [wishlist walk](03_wishlist.md) and are refused here.
 - **Filed into the wrong list:** press `ctrl-u` right away. Later, move it in
   Contacts.app.
-- **Several iCloud-like accounts:** add `--container <id>`; `stats` prints the
-  identifiers.
+- **Several iCloud-like accounts:** the tool stops with "Multiple CardDAV
+  containers found" and lists each account's identifier; add
+  `--container <id>` to pick one.
 - **A contact ended up in two lists:** run `contacts-organizer audit`.
 
 ______________________________________________________________________

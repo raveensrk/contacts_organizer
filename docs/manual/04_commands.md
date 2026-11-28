@@ -13,8 +13,9 @@ Run `contacts-organizer --help` for the full list. All commands take
 contacts-organizer stats
 ```
 
-Total, filed and unfiled contacts, a count per list, and a wishlist section. It
-also prints account identifiers for `--container`.
+Total, filed and unfiled contacts, a count per list, a wishlist section and
+the triage order in use. It prints the identifier of the account it read and
+lists any other accounts, which it does not touch.
 
 ## lists
 
@@ -22,7 +23,8 @@ also prints account identifiers for `--container`.
 contacts-organizer lists
 ```
 
-Prints the lists in your iCloud account.
+Prints the names of the lists in your iCloud account, one per line. Unlike
+the other commands it includes Wishlist and No Wishlist.
 
 ## audit
 
