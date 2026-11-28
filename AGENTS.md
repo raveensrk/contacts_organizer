@@ -1,7 +1,7 @@
 # AGENTS.md
 
 Code notes for agents. The design and every rule live in the bible,
-[contacts_organizer.md](contacts_organizer.md); this file maps them to code.
+[docs/design/README.md](docs/design/README.md); this file maps them to code.
 
 ## Stack
 
@@ -33,7 +33,10 @@ Code notes for agents. The design and every rule live in the bible,
     `SQLiteReader`.
   - `Config.swift`: `IgnoreConfig` parser and writer.
 - `Tests/contacts-organizerTests/`: XCTest suites, plus `TerminalSimulator`.
-- `docs/screenshot.svg`: README image only.
+- `docs/screenshot.svg`: README image only, generated from the real
+  `Render.card` and `InteractivePicker.frame` output with invented names.
+- `docs/design/`: the bible. `docs/manual/`: the user manual.
+  `docs/notes/`: working notes.
 
 ## Commands
 
