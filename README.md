@@ -19,8 +19,7 @@ contacts are ignored — macOS cannot reliably edit their groups.
 ## Install
 
 ```sh
-swift build -c release
-ln -sf "$PWD/.build/release/contacts-organizer" ~/.local/bin/contacts-organizer
+./install.sh            # builds and copies contacts-organizer to ~/.local/bin
 ```
 
 macOS 13 or later, no runtime dependencies. Tests: `swift test`.

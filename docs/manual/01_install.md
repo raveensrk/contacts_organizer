@@ -8,12 +8,13 @@ The chapters after it assume this is done.
 You need macOS 13 or later and Swift 6 (Xcode or the command line tools).
 
 ```sh
-swift build -c release
-ln -sf "$PWD/.build/release/contacts-organizer" ~/.local/bin/contacts-organizer
+./install.sh
 ```
 
-`~/.local/bin` must be on your PATH. The link points at the build output, so to
-update, pull and run `swift build -c release` again.
+It builds a release binary and copies it to `~/.local/bin/contacts-organizer`
+(`--dest DIR` for another folder). `~/.local/bin` must be on your PATH. To
+update, pull and run `./install.sh` again, or install every app at once with
+`install_all_my_apps_from_repos.sh`.
 
 ## Contacts permission
 
