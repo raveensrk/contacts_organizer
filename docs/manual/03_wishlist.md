@@ -1,4 +1,7 @@
-# Wishlist: who gets Diwali wishes
+# 3. Wishlist: who gets Diwali wishes
+
+The wishlist walk works like [triage](02_triage.md), with the same picker and
+keys, but it sorts every contact into Wishlist or No Wishlist.
 
 ```sh
 contacts-organizer wishlist           # ask about undecided contacts
@@ -45,3 +48,8 @@ The choice is saved in `~/.config/contacts-organizer/config.toml` (or under
 - **Send the wishes:** `contacts-organizer wishlist --export > wishes.csv`.
 - **Skip all work contacts:** run `wishlist ignore` and tick the work lists.
 - **Change your mind about someone:** `wishlist --review`.
+
+______________________________________________________________________
+
+[Previous: Triage: filing contacts](02_triage.md) ·
+[Next: Other commands](04_commands.md)

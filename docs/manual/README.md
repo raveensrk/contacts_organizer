@@ -8,12 +8,12 @@ contacts have piled up.
 Only the **iCloud** account is touched. Google, Exchange and "On My Mac"
 contacts are ignored, because macOS cannot reliably edit their groups.
 
-## Chapters
+## Contents
 
-1. [Install and permissions](install.md)
-1. [Triage: filing contacts](triage.md)
-1. [Wishlist: who gets Diwali wishes](wishlist.md)
-1. [Other commands: stats, lists, audit, doctor](commands.md)
+1. [Install and permissions](01_install.md)
+1. [Triage: filing contacts](02_triage.md)
+1. [Wishlist: who gets Diwali wishes](03_wishlist.md)
+1. [Other commands: stats, lists, audit, doctor](04_commands.md)
 
 ## Quick start
 

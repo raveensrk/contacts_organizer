@@ -1,4 +1,7 @@
-# Install and permissions
+# 1. Install and permissions
+
+This chapter gets the tool built, installed and allowed to read your contacts.
+The chapters after it assume this is done.
 
 ## Build and install
 
@@ -41,4 +44,8 @@ Contacts on under your terminal. Nothing else uses Contacts.app.
 
 ## Something is wrong
 
-Run `contacts-organizer doctor`. See [Other commands](commands.md#doctor).
+Run `contacts-organizer doctor`. See [Other commands](04_commands.md#doctor).
+
+______________________________________________________________________
+
+[Back to contents](README.md) · [Next: Triage: filing contacts](02_triage.md)

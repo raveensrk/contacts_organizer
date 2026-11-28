@@ -1,4 +1,8 @@
-# Triage: filing contacts
+# 2. Triage: filing contacts
+
+With the tool installed and allowed in (see
+[Install and permissions](01_install.md)), this is the command you will run
+most: it files the contacts that are in no list.
 
 ```sh
 contacts-organizer          # same as: contacts-organizer triage
@@ -9,8 +13,8 @@ For each one it shows the card and your lists. Move to a list, or type to
 filter, and press `enter`: the contact is filed at once.
 
 Each contact goes into exactly one list. Wishlist and No Wishlist do not count
-as lists here (see [Wishlist](wishlist.md)), so a contact that is only in those
-still shows up.
+as lists here (see [Wishlist](03_wishlist.md)), so a contact that is only in
+those still shows up.
 
 ## Keys
 
@@ -44,3 +48,8 @@ CONTACTS_ORGANIZER_SIMPLE=1 contacts-organizer
 - **Several iCloud-like accounts:** add `--container <id>`; `stats` prints the
   identifiers.
 - **A contact ended up in two lists:** run `contacts-organizer audit`.
+
+______________________________________________________________________
+
+[Previous: Install and permissions](01_install.md) ·
+[Next: Wishlist: who gets Diwali wishes](03_wishlist.md)
