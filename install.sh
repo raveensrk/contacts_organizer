@@ -9,7 +9,7 @@
 # DIR (default ~/.local/bin) and prints "installed: PATH". A copy, not a
 # link, so it keeps working when built from a throwaway copy of the repo.
 # macOS 13 or later. Tests run only by hand (swift test).
-# install_all_my_apps_from_repos.sh calls this.
+# install_apps calls this.
 apply=0 args=()
 for a in "$@"; do if [ "$a" = --apply ]; then apply=1; else args+=("$a"); fi; done
 set -- ${args[@]+"${args[@]}"}

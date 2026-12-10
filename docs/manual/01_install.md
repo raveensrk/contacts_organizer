@@ -14,7 +14,7 @@ You need macOS 13 or later and Swift 6 (Xcode or the command line tools).
 It builds a release binary and copies it to `~/.local/bin/contacts-organizer`
 (`--dest DIR` for another folder). `~/.local/bin` must be on your PATH. To
 update, pull and run `./install.sh` again, or install every app at once with
-`install_all_my_apps_from_repos.sh`.
+`install_apps`.
 
 ## Contacts permission
 
